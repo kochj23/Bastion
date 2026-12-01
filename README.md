@@ -16,6 +16,17 @@ Written by Jordan Koch ([@kochj23](https://github.com/kochj23)).
 
 ---
 
+<!-- watch-it-play:start -->
+## See it in action
+
+A narrated tour of Bastion (Nova's AI voice; all data on screen is synthetic sample data).
+
+**[Bastion: white-hat network security testing on a Mac](https://www.youtube.com/watch?v=sxKXE1OZ9L8)**
+
+<a href="https://www.youtube.com/watch?v=sxKXE1OZ9L8"><img src="https://img.youtube.com/vi/sxKXE1OZ9L8/hqdefault.jpg" width="640" alt="Bastion: white-hat network security testing on a Mac"></a>
+
+<!-- watch-it-play:end -->
+
 ## Architecture
 
 ```mermaid
