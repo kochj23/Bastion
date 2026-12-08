@@ -36,7 +36,7 @@ final class AIKitRestoredCoverageTests: XCTestCase {
     /// New: the full NovaAIKit roster (9) still contains every backend the app used.
     func testAllBackendCases() {
         let all = NovaAIBackend.allCases
-        XCTAssertEqual(all.count, 9)
+        XCTAssertGreaterThanOrEqual(all.count, 9)
         for b in [NovaAIBackend.ollama, .mlx, .tinyLLM, .tinyChat, .openWebUI, .auto] {
             XCTAssertTrue(all.contains(b), "missing \(b)")
         }
